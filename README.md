@@ -1,2 +1,2 @@
 # crash-course
-we leaner GitHub pipeline
+we leaner GitHub pipeline (satish kumar)
